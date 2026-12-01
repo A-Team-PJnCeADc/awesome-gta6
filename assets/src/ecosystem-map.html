@@ -39,7 +39,7 @@
 <script>
 const COLS = [
   {name:"Archives", spec:"RPF9 container", out:"Browse / extract", note:"start here",
-   tools:["PercyStar","Percy6Stars","SixNG","6stars","rpf9-explorer","6to5m","vice-lens","gta6-explorer","OpenRPF9","OpenVI","openrage","OpenRAGE","OpenSix","forge9","leonida-forge","Chomp","Lineup","ViceViewerVI","RageForge","rpf9-extract","zeozeozeo/rpf9"]},
+   tools:["PercyStar","Percy6Stars","SixNG","6stars","rpf9-explorer","6to5m","vice-lens","gta6-explorer","OpenRPF9","OpenVI","openrage","OpenRAGE","OpenSix","forge9","leonida-forge","Chomp","Lineup","ViceViewerVI","RageForge","rpf9-extract","zeozeozeo/rpf9","vicerpf"]},
   {name:"Textures", spec:"TTPF · BCPack · Gfx10", out:"PNG / DDS", note:"BC1–BC7 decoded",
    tools:["ttpf-studio","ttpf-viewer","bcpack-rs","bcpack-gpu-hlsl","bcpack-gpu-sdk","rage-texture","bcpack-decoder","SixNG","rpf9-explorer","openrage","OpenRAGE","Chomp","Percy6Stars","6to5m"]},
   {name:"Audio", spec:"ADAT · AWC · Opus · XMA2", out:"WAV / Ogg", note:"Opus remux",
@@ -49,11 +49,11 @@ const COLS = [
   {name:"Models & maps", spec:"Drawables · placements", out:"glTF / OBJ", note:"+ map data",
    tools:["SixNG","PercyStar","Percy6Stars","rpf9-explorer","6stars","6to5m","vice-lens","OpenVI","openrage","OpenRAGE","Chomp","ttpf-studio","rage9-re"]},
   {name:"Shaders", spec:"RDNA2 · GFX10.3", out:"SPIR-V / DXIL", note:"26,503 lifted",
-   tools:["xcl","VIctory","OpenScarlett","xbox-emulator","Xbox2Windows","PercyScarlett","five-star-recomp","OpenScarlett CE","XSXEmu","Xenora","ScarlettCompat","openrage","AnyPS5"]},
+   tools:["xcl","foxhound","OpenScarlett","xbox-emulator","Xbox2Windows","PercyScarlett","five-star-recomp","OpenScarlett CE","XSXEmu","Xenora","ScarlettCompat","openrage","AnyPS5"]},
   {name:"Executable", spec:"PE32+ · d3d12_xs · kernelx", out:"PC runtime", note:"25–44 fps, early",
-   tools:["VIctory","VIctory-NVIDIA","foxhound","VIctory-xmem","victory-fork","VIctoryUnified","Vice-Tay","VI-BR-PORT","ReVIctory","Copperframe","RAZDA4A-XEN","victory-rx580","VIctory-Arc","VIctory-macOS","halfwave50","BareMetalVI","Mandy-MacOS","Deya012 Metal","cool_fox","Leonida Legacy","xcl","XSEmu","ScarlettPort","OpenScarlett","xbox-emulator","TomBox","Xbox2Windows","ScarlettX","XValkyrie","TuxBox","PercyScarlett","OpenScarlett CE","five-star-recomp","AnyXboxX","Scarlight","AnyBox","OpenEra","G6Recomp","ProjectReCity","Xenora","XSXEmu","GTA6-BootTest","g6shim","Xbgtasix","ScarlettCompat","nativ64","scarlett-layer","GTAVI-Recomp","AnyPS5"]},
+   tools:["foxhound","VIctory-xmem","VIctoryUnified","ReVIctory","Copperframe","Broadside-RT","victory-stas","victory-rx580","VIctory-Arc","ApplePickerVI","VIctory-macOS","BareMetalVI","shitisix","Mandy-MacOS","Deya012 Metal","cool_fox","Leonida Legacy","xcl","XSEmu","OpenScarlett","xbox-emulator","TomBox","Xbox2Windows","ScarlettX","XValkyrie","TuxBox","PercyScarlett","OpenScarlett CE","five-star-recomp","Scarlight","AnyBox","OpenEra","VICL","G6Recomp","ProjectReCity","Xenora","XSXEmu","GTA6-BootTest","g6shim","Xbgtasix","ScarlettCompat","nativ64","scarlett-layer","GTAVI-Recomp","AnyPS5"]},
 ];
-const SPECS = ["GTA6-Asset-Info","gta-vi-port-research","RPF9-tools","0x52504639","rpf9-research","gta6-namehash","leonidaforge/research","gta6-hash-database","shader-census","rage-tools-vi","VI-vr-port","rdna2-dis","rdna-isa-ref","rdna2-conformance","victory-xcl-graft","leonida-framelab","ttpf-spec","xbox-hle-lab","gta6-wiki","rage9-re","gta-vi-data-dumps","StringsDatabase","victory-memory-stack","gta6-modding-sdk","scripthook-vi","GTAVI-Native-Database","VIper"];
+const SPECS = ["GTA6-Asset-Info","gta-vi-port-research","RPF9-tools","0x52504639","rpf9-research","gta6-namehash","leonidaforge/research","gta6-hash-database","shader-census","rage-tools-vi","VI-vr-port","rdna2-dis","rdna-isa-ref","rdna2-conformance","victory-xcl-graft","leonida-framelab","ttpf-spec","xbox-hle-lab","gta6-wiki","rage9-re","gta-vi-data-dumps","StringsDatabase","victory-memory-stack","gta6-modding-sdk","scripthook-vi","vicehook","GTAVI-Native-Database","VIper"];
 // Dusk sky at the left to the horizon at the right; the last two bands are light enough for dark text.
 const BANDS = ["#1b1a45","#3b2466","#6c2a78","#a92f72","#d8475a","#f0783c","#f7ab47"];
 
