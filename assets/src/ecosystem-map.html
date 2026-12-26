@@ -96,7 +96,7 @@
 <script>
 const COLS = [
   {name:"Archives", why:"Open & unpack game files", io:"RPF9 → browse & extract",
-   tools:["PercyStar","Percy6Stars","SixNG","6stars","rpf9-explorer","6to5m","gta6-explorer","OpenVI","openrage","OpenRAGE","OpenSix","forge9","leonida-forge","Chomp","ViceViewerVI","zeozeozeo/rpf9","RPFPackLib","vicerpf"]},
+   tools:["PercyStar","Percy6Stars","SixNG","6stars","rpf9-explorer","6to5m","gta6-explorer","OpenVI","openrage","OpenRAGE","LeonidaWalker","OpenSix","OpenSix (mybugga)","forge9","leonida-forge","Chomp","ViceViewerVI","zeozeozeo/rpf9","RPFPackLib","vicerpf"]},
   {name:"Textures", why:"Convert console images", io:"TTPF / BCPack → PNG, DDS",
    tools:["ttpf-viewer","bcpack-rs","fast-bcpack","bcpack-gpu-hlsl","bcpack-gpu-sdk","bcpack-decoder","SixNG","rpf9-explorer","openrage","OpenRAGE","Chomp","Percy6Stars","6to5m","vicerpf"]},
   {name:"Audio", why:"Extract radio & sound", io:"ADAT / AWC → WAV, Ogg",
@@ -104,14 +104,14 @@ const COLS = [
   {name:"Video", why:"Play in-game movies", io:"Bink 2 (BK2) → play / MP4",
    tools:["PercyStar","Percy6Stars","bink-player-mac","bink2-decoder","rpf9-explorer","openrage","OpenRAGE","Chomp"]},
   {name:"3D & Maps", why:"Export models to Blender", io:"Meshes → glTF, OBJ",
-   tools:["SixNG","PercyStar","Percy6Stars","rpf9-explorer","6stars","6to5m","OpenVI","openrage","OpenRAGE","Chomp","vicerpf","leonida-unfolded","rage9-re"]},
+   tools:["SixNG","PercyStar","Percy6Stars","rpf9-explorer","6stars","LeonidaWalker","6to5m","OpenVI","openrage","OpenRAGE","OpenSix","OpenSix (mybugga)","Chomp","ViceViewerVI","vicerpf","leonida-unfolded","rage9-re"]},
   {name:"Shaders", why:"Translate GPU graphics", io:"RDNA2 → DXIL / SPIR-V",
-   tools:["larp","Darner","AME","deVIant","xbox-emulator","OpenEra","XSXEmu","Xenora","openrage","AnyPS5","rdna2-dis","rdna2-conformance"]},
-  {name:"Play on PC & Mac", why:"Run the console .exe natively", io:"Xbox/PS5 → PC/Mac/Android · 25–47 fps",
-   tools:["VODKA","larp","larp-amd","vodka-rdna","Darner","jaxe","VIctory-xmem","SlaktarnVI","ReVIctory","ReVictory-RDNA3","VIctory-SandBar","longroad","SixSeven","Aura","Port Gellhorn","VIctory-Turing","VIctory-LITE","victory-low-end","deVIant","victory-rx580","cnf-larp-arc-b580","larp-on-arc","MacBox GDK","MacBox (srt54558)","WinMac","Palmera","BareMetalVI","shitisix","VIvid","xcl-mac","XSXEmu","Xenora","AME","PengVIn","mandy","XSEmu","xbox-emulator","XValkyrie","TuxBox","Scarlight","OpenEra","ProjectReCity","Xbgtasix","nativ64","Glory","AnyPS5"]},
+   tools:["larp","Darner","AME","qfv","Hustler","ProjectReCity","xbox-emulator","OpenEra","XSXEmu","Xenora","AnyPS5","forge9","rdna2-dis","rdna2-conformance"]},
+  {name:"Play on PC & Mac", why:"Run the console .exe natively", io:"Xbox/PS5 → PC/Mac/Android · 25–37 fps",
+   tools:["larp","larp-more-better","Vodka Continued","vodka-rdna","victory-bogdy","Tequila","Suspect","Coroq","Darner","jaxe","Clancy","yotikz","VIne-xmem","SlaktarnVI","VIctory-SandBar","Port Gellhorn","Vodka Legacy","larp-on-arc","PascalVODKA","deVIant-2","Vice-Pascal","victory-rx580","Aura","Redline","PengVIn","mandy","Hustler","qfv","AME","WinMac","MacBox GDK","vodka-macos","HybridMac","Florida Driving Sim","BareMetalVI","VIvid","shitisix","ProjectReCity","xbox-emulator","XValkyrie","OpenEra","TuxBox","Xbgtasix","nativ64","Glory","AnyPS5"]},
 ];
-const SPECS = ["GTA6-Asset-Info","0x52504639","rpf9-research","leonidaforge/research","rage-tools-vi","rage9-re","gta-6-decompile","gta6-namehash","gta6-hash-database","gta-vi-data-dumps","OpenVI-CE Strings"];
-const MODS = ["Keystone","truekeys","VI Menu","Chiev VI","VISE","vicehook","VIrage","gta6-native-db","VIper","bbc-mods","Kerosene","Menyoo DX12","WorldSmith","Modmee","4PlayersCoop","Altify MP","GTA VI VR","VI:MP","FasterMP","AmericasM","ReVIvedMP","gta6master","gta6master-vodka","ML6","FruitBasket","ViceSub","LeonidaSub","VICEHUSTLING","Leonida Patrol","Leonida Undead","Twinport","enRAGE VI"];
+const SPECS = ["GTA6-Asset-Info","0x52504639","rpf9-research","leonidaforge/research","rage-tools-vi","rage9-re","gta-6-decompile","gta6-namehash","gta6-hash-database","gta6-native-db","gta-vi-data-dumps","OpenVI-CE Strings"];
+const MODS = ["VISE","vicehook","VIper","Kerosene","Menyoo DX12","Modmee","Protagonist Swap","gta6master","WorldSmith","Chiev VI","Keystone","VI:MP","FasterMP","PlaySixM","AmericasM","ReVIvedMP","4PlayersCoop","Twinport","truekeys","JF PC Controls","GTA VI VR","ViceNET","enRAGE VI","VICEHUSTLING","Leonida Patrol","Leonida Undead","ExtendedShops","DriveHUD","x3GPS","Meritline","ViceSub","LeonidaSub","Vice City Studio","aVIary","Palm","VIrage","FruitBasket","ML6"];
 // Dusk sky at the left to the horizon at the right; the last two bands are light enough for dark text.
 const BANDS = ["#1b1a45","#3b2466","#6c2a78","#a92f72","#d8475a","#f0783c","#f7ab47"];
 
