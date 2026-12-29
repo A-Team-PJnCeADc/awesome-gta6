@@ -281,6 +281,7 @@ For a longer list of multiplayer projects, with status and activity dates, see [
 - [ViceNET](https://github.com/trevaun23/ViceNET) (`MIT`): AI story-mode NPCs you can talk to by text or microphone, who remember you and text back.
 - [Leonida Voices](https://github.com/ssyst3mfr/leonida-voices) (`GPL-3.0`): talk to any NPC by microphone and they answer in their own accent.
 - [Leonida Undead](https://github.com/ssyst3mfr/leonida-undead) (`GPL-3.0`): zombie waves with a shop, a mystery box and four-player co-op.
+- [Superhuman](https://github.com/pbweb-studio/superhuman-mod) (custom license): flight, telekinesis and laser eyes for Jason and Lucia with their own animation sets, for `VISE`. The Luau scripts are readable in the repo, animations and sounds are only in the release.
 
 **Look, HUD and sound:**
 - [ExtendedShops](https://github.com/iMex6K/ExtendedShops) (custom license): buy the styles and clothes NPCs wear in the game's own shops.
